@@ -36,3 +36,4 @@
 - GRAPH Kruskal() const;//Kruskal算法
 - void Dijkstra() const;//Dijkstra算法
 - void Floyd() const;//Floyd算法
+- LIST<long long> Topo_sort(const bool output) const;//拓扑排序
