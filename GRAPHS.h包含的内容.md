@@ -37,3 +37,4 @@
 - void Dijkstra() const;//Dijkstra算法
 - void Floyd() const;//Floyd算法
 - LIST<long long> Topo_sort(const bool output) const;//拓扑排序
+- void Critical_path() const;//关键路径
